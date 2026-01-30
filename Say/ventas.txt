@@ -1,0 +1,6 @@
+
+Nueva venta:
+Super Mario Odyssey - Cantidad: 3, Subtotal: $1499.97
+Animal Crossing: New Horizons - Cantidad: 4, Subtotal: $1599.96
+Descuento: $309.99
+Total final: $2789.94

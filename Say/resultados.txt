@@ -1,0 +1,2 @@
+El promedio de las calificaciones es: 77.33
+Su salario diario es: 740.74
